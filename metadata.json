@@ -1,0 +1,6 @@
+{
+  "name": "Amazing India Travels — Shimla",
+  "description": "Interactive 3D Himalayan tour portal for Amazing India Travels, headquartered in Lower Summer Hill, Shimla. Explore Himachal, Spiti Valley, Kinnaur, Manali, and pan-India tours, fleet rentals, and custom itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
